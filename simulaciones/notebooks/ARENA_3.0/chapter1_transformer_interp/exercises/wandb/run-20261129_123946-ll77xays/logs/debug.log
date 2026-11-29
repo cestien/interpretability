@@ -1,0 +1,35 @@
+2026-11-29 12:39:46,755 INFO    MainThread:16307 [wandb_init.py:setup_run_log_directory():739] Logging user logs to /home/cestien/trabajo/zero-res/zrc/interpretability/simulaciones/notebooks/ARENA_3.0/chapter1_transformer_interp/exercises/wandb/run-20261129_123946-ll77xays/logs/debug.log
+2026-11-29 12:39:46,755 INFO    MainThread:16307 [wandb_init.py:setup_run_log_directory():740] Logging internal logs to /home/cestien/trabajo/zero-res/zrc/interpretability/simulaciones/notebooks/ARENA_3.0/chapter1_transformer_interp/exercises/wandb/run-20261129_123946-ll77xays/logs/debug-internal.log
+2026-11-29 12:39:46,755 INFO    MainThread:16307 [wandb_init.py:monkeypatch_ipython():658] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7fef0c26a290>
+2026-11-29 12:39:46,755 INFO    MainThread:16307 [wandb_init.py:init():783] calling init triggers
+2026-11-29 12:39:46,755 INFO    MainThread:16307 [wandb_init.py:init():788] wandb.init called with sweep_config: {}
+config: {'batch_size': 32, 'epochs': 10, 'max_steps_per_epoch': 500, 'lr': 0.001, 'weight_decay': 0.01, 'wandb_project': 'day1-demotransformer', 'wandb_name': None, 'eval_prompt': 'Once upon a time', '_wandb': {}}
+2026-11-29 12:39:48,610 INFO    MainThread:16307 [wandb_init.py:init():831] starting backend
+2026-11-29 12:39:48,610 INFO    MainThread:16307 [wandb_init.py:init():846] sending inform_init request
+2026-11-29 12:39:48,922 INFO    MainThread:16307 [wandb_init.py:init():851] backend started and connected
+2026-11-29 12:39:48,927 INFO    MainThread:16307 [wandb_run.py:_label_probe_notebook():1290] probe notebook
+2026-11-29 12:39:48,929 INFO    MainThread:16307 [wandb_init.py:init():921] updated telemetry
+2026-11-29 12:39:48,938 INFO    MainThread:16307 [wandb_init.py:init():944] communicating run to backend with 90.0 second timeout
+2026-11-29 12:39:49,675 INFO    MainThread:16307 [wandb_init.py:init():981] starting run threads in backend
+2026-11-29 12:39:49,976 INFO    MainThread:16307 [wandb_run.py:_console_start():2626] atexit reg
+2026-11-29 12:39:49,976 INFO    MainThread:16307 [wandb_run.py:_redirect():2476] redirect: wrap_raw
+2026-11-29 12:39:49,976 INFO    MainThread:16307 [wandb_run.py:_redirect():2545] Wrapping output streams.
+2026-11-29 12:39:49,976 INFO    MainThread:16307 [wandb_run.py:_redirect():2568] Redirects installed.
+2026-11-29 12:39:49,977 INFO    MainThread:16307 [wandb_init.py:init():1019] run started, returning control to user process
+2026-11-29 12:39:50,574 INFO    MainThread:16307 [wandb_init.py:_post_run_cell_hook():624] [no run ID] resuming backend
+2026-11-29 12:41:08,127 INFO    MainThread:16307 [jupyter.py:save_ipynb():368] [no run ID] not saving jupyter notebook
+2026-11-29 12:41:08,127 INFO    MainThread:16307 [wandb_init.py:_pre_run_cell_hook():613] [no run ID] pausing backend
+2026-11-29 12:41:08,129 INFO    MainThread:16307 [wandb_init.py:_post_run_cell_hook():624] [no run ID] resuming backend
+2026-11-29 12:41:33,922 INFO    MainThread:16307 [jupyter.py:save_ipynb():368] [no run ID] not saving jupyter notebook
+2026-11-29 12:41:33,922 INFO    MainThread:16307 [wandb_init.py:_pre_run_cell_hook():613] [no run ID] pausing backend
+2026-11-29 12:41:33,927 INFO    MainThread:16307 [wandb_init.py:_post_run_cell_hook():624] [no run ID] resuming backend
+2026-11-29 12:41:42,508 INFO    MainThread:16307 [jupyter.py:save_ipynb():368] [no run ID] not saving jupyter notebook
+2026-11-29 12:41:42,508 INFO    MainThread:16307 [wandb_init.py:_pre_run_cell_hook():613] [no run ID] pausing backend
+2026-11-29 12:41:42,896 INFO    MainThread:16307 [wandb_run.py:_finish():2397] finishing run cestien-aiva/day1-demotransformer/ll77xays
+2026-11-29 12:41:42,897 INFO    MainThread:16307 [jupyter.py:save_history():441] not saving jupyter history
+2026-11-29 12:41:42,897 INFO    MainThread:16307 [jupyter.py:save_ipynb():368] not saving jupyter notebook
+2026-11-29 12:41:42,897 INFO    MainThread:16307 [wandb_init.py:_jupyter_teardown():637] cleaning up jupyter logic
+2026-11-29 12:41:42,897 INFO    MainThread:16307 [wandb_run.py:_atexit_cleanup():2593] got exitcode: 0
+2026-11-29 12:41:42,898 INFO    MainThread:16307 [wandb_run.py:_restore():2575] restore
+2026-11-29 12:41:42,898 INFO    MainThread:16307 [wandb_run.py:_restore():2581] restore done
+2026-11-29 12:41:44,381 INFO    MainThread:16307 [wandb_run.py:_footer_sync_info():4025] logging synced files
